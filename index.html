@@ -1,0 +1,632 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>IraStore99 - Solusi Kebutuhan Digital Kamu</title>
+<meta name="description" content="IraStore99 menyediakan berbagai kebutuhan digital seperti Robux, APK premium, top up game, dan layanan digital lainnya." />
+<meta name="theme-color" content="#fff7f9" />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="IraStore99 - Solusi Kebutuhan Digital Kamu" />
+<meta property="og:description" content="Robux, APK premium, top up game, dan layanan digital lainnya. Proses cepat dan mudah." />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'></text></svg>" />
+<style>
+:root{
+  --bg:#fffdfc; --bg-soft:#fff6f8; --pink-50:#fff1f5; --pink-100:#ffe2ea; --pink-200:#ffcfdc;
+  --pink-400:#ff8fae; --pink-500:#f4708f; --pink-600:#e05579;
+  --brown:#3b2b28; --brown-2:#6b5450; --brown-3:#9b8480;
+  --card:#ffffff; --border:#f3e3e6; --shadow:0 10px 30px -14px rgba(94,52,60,.28);
+  --shadow-lg:0 24px 50px -22px rgba(94,52,60,.38);
+  --r:22px; --r-lg:28px; --maxw:1180px;
+  --font:'Plus Jakarta Sans',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--font);color:var(--brown);background:var(--bg);overflow-x:hidden;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
+:focus-visible{outline:3px solid var(--pink-400);outline-offset:2px;border-radius:12px}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 20px}
+section{scroll-margin-top:84px}
+h1,h2,h3{margin:0;letter-spacing:-.02em;line-height:1.15}
+p{margin:0;line-height:1.65}
+.muted{color:var(--brown-2)}
+.eyebrow{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--pink-600);background:var(--pink-50);border:1px solid var(--pink-100);padding:7px 14px;border-radius:999px}
+.sec-head{text-align:center;max-width:640px;margin:0 auto 34px}
+.sec-head h2{font-size:clamp(26px,4.4vw,40px);margin:14px 0 10px;font-weight:800}
+.sec-head p{color:var(--brown-2);font-size:15px}
+.pad{padding:72px 0}
+.pad-sm{padding:52px 0}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:12px 22px;border-radius:999px;font-weight:700;font-size:15px;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;white-space:nowrap}
+.btn:active{transform:scale(.97)}
+.btn-primary{background:linear-gradient(135deg,var(--pink-500),var(--pink-400));color:#fff;box-shadow:0 12px 26px -12px rgba(224,85,121,.75)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 18px 34px -14px rgba(224,85,121,.8)}
+.btn-ghost{background:#fff;border:1px solid var(--border);color:var(--brown);box-shadow:var(--shadow)}
+.btn-ghost:hover{transform:translateY(-2px);background:var(--pink-50)}
+.btn-soft{background:var(--pink-100);color:var(--pink-600)}
+.btn-soft:hover{background:var(--pink-200)}
+.btn-sm{min-height:40px;padding:9px 16px;font-size:14px}
+.btn-block{width:100%}
+.card{background:var(--card);border:1px solid var(--border);border-radius:var(--r);box-shadow:var(--shadow)}
+
+/* NAVBAR */
+header.nav{position:sticky;top:0;z-index:60;transition:background .25s ease,box-shadow .25s ease,backdrop-filter .25s}
+header.nav.scrolled{background:rgba(255,253,252,.78);backdrop-filter:blur(14px);box-shadow:0 1px 0 var(--border),0 12px 30px -26px rgba(94,52,60,.6)}
+.nav-in{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:14px;height:70px}
+.logo{display:flex;align-items:center;gap:10px;min-width:0}
+.logo-mark{width:36px;height:36px;flex:0 0 auto;border-radius:12px;background:linear-gradient(135deg,var(--pink-500),var(--pink-400));color:#fff;display:grid;place-items:center;font-weight:800;font-size:15px;box-shadow:0 8px 18px -8px rgba(224,85,121,.9)}
+.logo b{font-size:18px;font-weight:800;letter-spacing:-.03em}
+.nav-links{display:none;gap:4px}
+.nav-links a{padding:9px 14px;border-radius:999px;font-size:14.5px;font-weight:600;color:var(--brown-2);transition:.18s}
+.nav-links a:hover{background:var(--pink-50);color:var(--pink-600)}
+.nav-cta{display:none;gap:8px;align-items:center}
+.burger{display:inline-grid;place-items:center;width:44px;height:44px;border-radius:14px;border:1px solid var(--border);background:#fff}
+.burger span{display:block;width:18px;height:2px;background:var(--brown);border-radius:2px;transition:.22s}
+.burger span+span{margin-top:4px}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+.mobile-menu{overflow:hidden;max-height:0;opacity:0;transition:max-height .32s ease,opacity .25s ease;background:rgba(255,253,252,.96);backdrop-filter:blur(12px);border-bottom:1px solid var(--border)}
+.mobile-menu.open{max-height:460px;opacity:1}
+.mobile-menu .inner{padding:12px 20px 20px;display:grid;gap:6px}
+.mobile-menu a.mlink{padding:12px 14px;border-radius:14px;font-weight:600;color:var(--brown-2)}
+.mobile-menu a.mlink:hover{background:var(--pink-50)}
+.mobile-menu .row{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:8px}
+@media(min-width:960px){.nav-links{display:flex}.nav-cta{display:flex}.burger{display:none}}
+
+/* HERO */
+.hero{position:relative;padding:52px 0 64px;background:radial-gradient(1000px 460px at 78% -8%,var(--pink-50),transparent 62%),linear-gradient(180deg,#fff,var(--bg-soft))}
+.hero-grid{display:grid;gap:38px;align-items:center}
+.hero h1{font-size:clamp(38px,9vw,68px);font-weight:800;margin:16px 0 6px;background:linear-gradient(120deg,var(--brown),var(--pink-600));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero .tag{font-size:clamp(17px,3.4vw,22px);font-weight:700;color:var(--pink-600)}
+.hero .sup{margin-top:14px;color:var(--brown-2);font-size:15.5px;max-width:520px}
+.hero-btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.hero-mini{display:flex;gap:8px;margin-top:14px}
+.stage{position:relative;min-height:330px;display:grid;place-items:center}
+.stage-core{width:min(100%,340px);padding:24px;border-radius:var(--r-lg);background:linear-gradient(160deg,#fff,var(--pink-50));border:1px solid var(--border);box-shadow:var(--shadow-lg)}
+.stage-core .big{font-size:34px}
+.stage-core h3{font-size:19px;margin:10px 0 4px}
+.bar{height:8px;border-radius:99px;background:var(--pink-100);overflow:hidden;margin-top:14px}
+.bar i{display:block;height:100%;width:82%;border-radius:99px;background:linear-gradient(90deg,var(--pink-500),var(--pink-400))}
+.float{position:absolute;display:flex;align-items:center;gap:8px;padding:10px 14px;background:#fff;border:1px solid var(--border);border-radius:16px;box-shadow:var(--shadow);font-size:13px;font-weight:700;animation:float 6s ease-in-out infinite}
+.float small{display:block;font-weight:600;color:var(--brown-3);font-size:11px}
+.f1{top:2%;left:0;animation-delay:0s}
+.f2{top:16%;right:0;animation-delay:.7s}
+.f3{bottom:20%;left:-4px;animation-delay:1.4s}
+.f4{bottom:2%;right:6%;animation-delay:2.1s}
+.f5{top:46%;right:-6px;animation-delay:2.8s}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+@media(min-width:900px){.hero-grid{grid-template-columns:1.05fr .95fr}.stage{min-height:430px}}
+
+/* STATS */
+.stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.stat{padding:22px 18px;text-align:center;border-radius:var(--r);background:#fff;border:1px solid var(--border);box-shadow:var(--shadow)}
+.stat b{display:block;font-size:clamp(24px,5vw,32px);font-weight:800;color:var(--pink-600)}
+.stat span{font-size:13px;color:var(--brown-2);font-weight:600}
+@media(min-width:768px){.stats{grid-template-columns:repeat(4,minmax(0,1fr))}}
+
+/* GRIDS */
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr))}
+.grid-2{display:grid;gap:16px;grid-template-columns:repeat(auto-fill,minmax(min(46%,230px),1fr))}
+.cat{padding:24px;border-radius:var(--r);background:#fff;border:1px solid var(--border);box-shadow:var(--shadow);transition:transform .2s,box-shadow .2s}
+.cat:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg)}
+.ico{width:48px;height:48px;border-radius:16px;display:grid;place-items:center;font-size:23px;background:var(--pink-50);border:1px solid var(--pink-100)}
+.cat h3{font-size:17px;margin:14px 0 6px}
+.cat p{font-size:14px;color:var(--brown-2)}
+.cat button{margin-top:14px;font-weight:700;color:var(--pink-600);font-size:14px;display:inline-flex;gap:6px;align-items:center}
+.cat button:hover{gap:10px}
+
+/* PRODUCT CARD */
+.pcard{position:relative;display:flex;flex-direction:column;padding:18px;border-radius:var(--r);background:#fff;border:1px solid var(--border);box-shadow:var(--shadow);transition:transform .2s,box-shadow .2s;text-align:left}
+.pcard:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg)}
+.pcard .thumb{width:100%;aspect-ratio:16/10;border-radius:16px;background:linear-gradient(150deg,var(--pink-50),#fff);display:grid;place-items:center;font-size:34px;border:1px solid var(--pink-100);overflow:hidden}
+.pcard .thumb img{width:100%;height:100%;object-fit:cover;object-position:center;display:block}
+.pcard h3{font-size:15.5px;margin:14px 0 4px}
+.pcard p{font-size:13px;color:var(--brown-2);min-height:34px}
+.price{margin-top:10px;font-size:17px;font-weight:800;color:var(--pink-600)}
+.dur{font-size:12px;color:var(--brown-3);font-weight:600}
+.badge{position:absolute;top:12px;right:12px;font-size:11px;font-weight:800;padding:6px 11px;border-radius:999px;background:var(--pink-500);color:#fff;box-shadow:0 8px 18px -10px rgba(224,85,121,.9)}
+.badge.soft{background:var(--pink-100);color:var(--pink-600)}
+.pcard .acts{margin-top:14px;display:grid;gap:8px}
+
+/* SEARCH */
+.toolbar{display:grid;gap:10px;padding:16px;border-radius:var(--r);background:#fff;border:1px solid var(--border);box-shadow:var(--shadow);margin-bottom:22px}
+.field{display:flex;align-items:center;gap:10px;padding:0 14px;border:1px solid var(--border);border-radius:16px;background:var(--bg-soft);min-height:48px}
+.field input{border:0;background:none;outline:none;width:100%;font-size:15px;color:var(--brown)}
+.selects{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+select{min-height:48px;border:1px solid var(--border);border-radius:16px;background:var(--bg-soft);padding:0 12px;font:inherit;font-size:14px;color:var(--brown-2);width:100%}
+@media(min-width:860px){.toolbar{grid-template-columns:1.4fr 1fr auto;align-items:center}.selects{grid-template-columns:1fr 1fr}}
+.empty{text-align:center;padding:48px 16px;color:var(--brown-2)}
+.empty div{font-size:40px;margin-bottom:10px}
+
+/* PRICE LIST */
+.robux-grid{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(min(100%,190px),1fr))}
+.rcard{position:relative;padding:18px;border-radius:20px;background:#fff;border:1px solid var(--border);box-shadow:var(--shadow);transition:.2s;text-align:center}
+.rcard:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg)}
+.rcard.top{border-color:var(--pink-200);background:linear-gradient(170deg,#fff,var(--pink-50))}
+.rcard .amt{font-weight:800;font-size:17px}
+.rcard .p{color:var(--pink-600);font-weight:800;margin:6px 0 12px}
+.rcard .thumb{width:100%;aspect-ratio:16/10;border-radius:16px;background:linear-gradient(150deg,var(--pink-50),#fff);display:grid;place-items:center;font-size:34px;border:1px solid var(--pink-100);overflow:hidden;margin-bottom:12px}
+.rcard .thumb img{width:100%;height:100%;object-fit:cover;object-position:center;display:block}
+.note{margin-top:18px;text-align:center;font-size:14px;color:var(--brown-2);background:var(--pink-50);border:1px dashed var(--pink-200);padding:14px;border-radius:18px}
+
+/* REVIEWS */
+.rev{padding:22px;border-radius:var(--r);background:#fff;border:1px solid var(--border);box-shadow:var(--shadow)}
+.rev .who{display:flex;align-items:center;gap:12px}
+.av{width:44px;height:44px;flex:0 0 auto;border-radius:50%;display:grid;place-items:center;font-weight:800;color:#fff;background:linear-gradient(135deg,var(--pink-500),var(--pink-400))}
+.stars{color:#f5a524;font-size:14px;letter-spacing:1px}
+.rev p{margin:12px 0;font-size:14.5px;color:var(--brown-2)}
+.rev .prod{font-size:12px;font-weight:700;color:var(--pink-600);background:var(--pink-50);padding:5px 11px;border-radius:999px;display:inline-block}
+.disclaimer{margin-top:18px;text-align:center;font-size:12.5px;color:var(--brown-3)}
+
+/* FAQ */
+.faq{max-width:780px;margin:0 auto;display:grid;gap:10px}
+.q{background:#fff;border:1px solid var(--border);border-radius:20px;box-shadow:var(--shadow);overflow:hidden}
+.q button{width:100%;display:flex;justify-content:space-between;align-items:center;gap:14px;padding:18px;text-align:left;font-weight:700;font-size:15px}
+.q .chev{transition:transform .25s;color:var(--pink-600);flex:0 0 auto}
+.q[data-open="true"] .chev{transform:rotate(180deg)}
+.q .ans{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.q .ans p{padding:0 18px 18px;font-size:14.5px;color:var(--brown-2)}
+
+/* CTA + FOOTER */
+.cta{position:relative;overflow:hidden;border-radius:32px;padding:52px 24px;text-align:center;background:linear-gradient(150deg,var(--pink-50),var(--pink-100));border:1px solid var(--pink-200)}
+.cta h2{font-size:clamp(26px,5vw,38px);font-weight:800}
+.cta p{margin:12px auto 24px;max-width:520px;color:var(--brown-2)}
+.blob{position:absolute;border-radius:50%;filter:blur(6px);opacity:.5;background:#fff}
+.b1{width:160px;height:160px;top:-60px;left:-40px}
+.b2{width:220px;height:220px;bottom:-110px;right:-50px}
+footer{background:var(--bg-soft);border-top:1px solid var(--border);padding:52px 0 26px;margin-top:64px}
+.fgrid{display:grid;gap:28px;grid-template-columns:repeat(auto-fit,minmax(160px,1fr))}
+footer h4{font-size:14px;margin:0 0 12px;font-weight:800}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:9px}
+footer a{font-size:14px;color:var(--brown-2)}
+footer a:hover{color:var(--pink-600)}
+.fbot{margin-top:34px;padding-top:18px;border-top:1px solid var(--border);text-align:center;font-size:13px;color:var(--brown-3)}
+
+/* FLOATING WA */
+.fab{position:fixed;right:16px;bottom:16px;z-index:70;width:56px;height:56px;border-radius:50%;display:grid;place-items:center;background:#25d366;color:#fff;box-shadow:0 14px 30px -12px rgba(37,211,102,.9)}
+.fab::after{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid #25d366;animation:pulse 2.6s ease-out infinite}
+@keyframes pulse{0%{transform:scale(1);opacity:.7}100%{transform:scale(1.6);opacity:0}}
+
+/* MODAL */
+.ov{position:fixed;inset:0;z-index:90;background:rgba(59,43,40,.45);backdrop-filter:blur(4px);display:none;align-items:flex-end;justify-content:center;padding:0}
+.ov.open{display:flex}
+.modal{width:100%;max-width:520px;max-height:92vh;overflow:auto;background:#fff;border-radius:26px 26px 0 0;padding:22px;box-shadow:var(--shadow-lg);animation:up .28s ease}
+@keyframes up{from{transform:translateY(24px);opacity:0}to{transform:none;opacity:1}}
+@media(min-width:640px){.ov{align-items:center;padding:20px}.modal{border-radius:26px}}
+.mhead{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;align-items:start;margin-bottom:16px}
+.mhead h3{font-size:19px}
+.x{width:38px;height:38px;border-radius:12px;background:var(--pink-50);display:grid;place-items:center;font-size:18px;color:var(--pink-600)}
+.row{display:flex;justify-content:space-between;gap:12px;padding:10px 0;font-size:14.5px;border-bottom:1px dashed var(--border)}
+.row b{font-weight:800}
+.row.total{border:0;font-size:17px;color:var(--pink-600)}
+.qty{display:flex;align-items:center;gap:10px}
+.qty button{width:34px;height:34px;border-radius:10px;background:var(--pink-50);color:var(--pink-600);font-weight:800}
+label.lbl{display:block;font-size:13px;font-weight:700;margin:14px 0 6px}
+input.inp{width:100%;min-height:48px;border:1px solid var(--border);border-radius:16px;background:var(--bg-soft);padding:0 14px;font:inherit;font-size:15px;outline:none}
+input.inp:focus{border-color:var(--pink-400)}
+.qris{width:100%;max-width:280px;margin:14px auto;border-radius:20px;border:1px solid var(--border)}
+.hint{font-size:13px;color:var(--brown-2);background:var(--pink-50);padding:12px;border-radius:16px;margin-top:12px}
+
+/* reveal */
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .55s ease,transform .55s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<a class="btn btn-soft" href="#produk" style="position:absolute;left:-9999px" onfocus="this.style.left='10px'" onblur="this.style.left='-9999px'">Lompat ke produk</a>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-in">
+    <a class="logo" href="#beranda"><span class="logo-mark">Ir</span><b>IraStore99</b></a>
+    <nav class="nav-links" aria-label="Navigasi utama">
+      <a href="#beranda">Beranda</a><a href="#produk">Produk</a><a href="#harga">Harga</a><a href="#review">Review</a><a href="#faq">FAQ</a>
+    </nav>
+    <div class="nav-cta">
+      <button class="btn btn-sm btn-ghost" onclick="alert('Fitur akun akan segera hadir. Untuk sekarang, pemesanan lewat Chat Admin ya!')">Masuk</button>
+      <button class="btn btn-sm btn-soft" onclick="alert('Pendaftaran akun akan segera hadir. Untuk sekarang, pemesanan lewat Chat Admin ya!')">Daftar</button>
+      <a class="btn btn-sm btn-primary" href="https://wa.me/6287767852091" target="_blank" rel="noopener">Chat Admin</a>
+    </div>
+    <button class="burger" id="burger" aria-label="Buka menu navigasi" aria-expanded="false" aria-controls="mmenu"><span></span><span></span><span></span></button>
+  </div>
+  <div class="mobile-menu" id="mmenu">
+    <div class="inner">
+      <a class="mlink" href="#beranda">Beranda</a><a class="mlink" href="#produk">Produk</a><a class="mlink" href="#harga">Harga</a><a class="mlink" href="#review">Review</a><a class="mlink" href="#faq">FAQ</a>
+      <div class="row" style="border:0;padding:0">
+        <button class="btn btn-sm btn-ghost btn-block" onclick="alert('Fitur akun akan segera hadir.')">Masuk</button>
+        <button class="btn btn-sm btn-soft btn-block" onclick="alert('Pendaftaran akan segera hadir.')">Daftar</button>
+      </div>
+      <a class="btn btn-primary btn-block" style="margin-top:8px" href="https://wa.me/6287767852091" target="_blank" rel="noopener">Chat Admin</a>
+    </div>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="beranda">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">Toko Produk Digital</span>
+      <h1>IraStore99</h1>
+      <p class="tag">Solusi kebutuhan digital kamu.</p>
+      <p class="sup">Temukan berbagai kebutuhan digital mulai dari Robux, aplikasi premium, hingga layanan digital lainnya dengan proses cepat dan mudah.</p>
+      <div class="hero-btns">
+        <a class="btn btn-primary" href="#produk">Mulai Belanja</a>
+        <a class="btn btn-ghost" href="https://wa.me/6287767852091" target="_blank" rel="noopener">Chat Admin</a>
+      </div>
+      <div class="hero-mini">
+        <button class="btn btn-sm btn-soft" onclick="alert('Fitur akun akan segera hadir.')">Masuk</button>
+        <button class="btn btn-sm btn-soft" onclick="alert('Pendaftaran akan segera hadir.')">Daftar</button>
+      </div>
+    </div>
+    <div class="stage" aria-hidden="true">
+      <div class="stage-core">
+        <div class="big"></div>
+        <h3>Pesanan Kilat</h3>
+        <p class="muted" style="font-size:14px">Pilih produk, bayar QRIS, konfirmasi ke Admin.</p>
+        <div class="bar"><i></i></div>
+        <p class="muted" style="font-size:12px;margin-top:8px">Proses pesanan biasanya cepat pada jam aktif Admin.</p>
+      </div>
+      <div class="float f1"><span>Robux<small>mulai Rp18.000</small></span></div>
+      <div class="float f2"><span>Netflix<small>Rp35.000</small></span></div>
+      <div class="float f3"><span>Canva<small>Rp30.000</small></span></div>
+      <div class="float f4"><span>Disney+<small>Rp30.000</small></span></div>
+      <div class="float f5"><span>iQIYI<small>Rp30.000</small></span></div>
+    </div>
+  </div>
+</section>
+
+<section class="pad-sm" id="statistik">
+  <div class="wrap reveal">
+    <div class="stats" id="stats">
+      <div class="stat"><b data-count="1000" data-suffix="+">0</b><span>Produk Terjual</span></div>
+      <div class="stat"><b data-text="4.9/5">0</b><span>Rating Pembeli</span></div>
+      <div class="stat"><b data-count="500" data-suffix="+">0</b><span>Pelanggan</span></div>
+      <div class="stat"><b data-count="99" data-suffix="%">0</b><span>Kepuasan</span></div>
+    </div>
+    <p class="muted" style="text-align:center;margin-top:16px;font-size:14px">Dipercaya pembeli untuk kebutuhan digital sehari-hari.</p>
+    <p style="text-align:center;margin-top:6px;font-size:12px;color:var(--brown-3)">Angka di atas merupakan data toko dan belum diverifikasi pihak ketiga.</p>
+  </div>
+</section>
+
+<section class="pad" id="kategori">
+  <div class="wrap">
+    <div class="sec-head reveal"><span class="eyebrow">Kategori</span><h2>Pilih kebutuhan digital kamu</h2><p>Semua kebutuhan digital harian dalam satu tempat yang rapi dan mudah dicari.</p></div>
+    <div class="grid reveal" id="catGrid"></div>
+  </div>
+</section>
+
+<section class="pad" id="produk" style="background:linear-gradient(180deg,#fff,var(--bg-soft))">
+  <div class="wrap">
+    <div class="sec-head reveal"><span class="eyebrow">Produk</span><h2>Produk Terlaris</h2><p>Cari, filter, dan urutkan produk sesuai kebutuhan kamu.</p></div>
+    <div class="toolbar reveal">
+      <div class="field">
+        <span aria-hidden="true"></span>
+        <label for="q" class="sr" style="position:absolute;left:-9999px">Cari produk</label>
+        <input id="q" type="search" placeholder="Cari produk, misalnya: robux, netflix..." autocomplete="off" />
+      </div>
+      <div class="selects">
+        <select id="fcat" aria-label="Filter kategori"><option value="all">Semua Kategori</option></select>
+        <select id="fsort" aria-label="Urutkan produk">
+          <option value="pop">Terpopuler</option>
+          <option value="asc">Harga Terendah</option>
+          <option value="desc">Harga Tertinggi</option>
+          <option value="az">Nama A-Z</option>
+        </select>
+      </div>
+      <button class="btn btn-ghost btn-sm" id="clear">Hapus Filter</button>
+    </div>
+    <div class="grid-2" id="prodGrid"></div>
+    <div class="empty" id="empty" hidden><div></div><b>Produk tidak ditemukan.</b><p class="muted" style="margin-top:6px">Coba kata kunci lain atau hapus filter.</p></div>
+  </div>
+</section>
+
+<section class="pad" id="harga">
+  <div class="wrap">
+    <div class="sec-head reveal"><span class="eyebrow">Harga</span><h2>Harga Robux</h2><p>Harga transparan, tinggal pilih nominal yang kamu butuhkan.</p></div>
+    <div class="robux-grid reveal" id="robuxGrid"></div>
+    <p class="note reveal">Tersedia nominal lainnya dengan kelipatan 500 Robux.</p>
+  </div>
+</section>
+
+<section class="pad" id="apk" style="background:linear-gradient(180deg,var(--bg-soft),#fff)">
+  <div class="wrap">
+    <div class="sec-head reveal"><span class="eyebrow">Aplikasi</span><h2>APK Premium</h2><p>Layanan aplikasi premium dengan durasi 1 bulan.</p></div>
+    <div class="grid-2 reveal" id="apkGrid"></div>
+  </div>
+</section>
+
+<section class="pad-sm">
+  <div class="wrap">
+    <div class="cta reveal" style="background:linear-gradient(150deg,#fff,var(--pink-50))">
+      <span class="blob b1"></span>
+      <h2>Ikuti Channel IraStore99</h2>
+      <p>Dapatkan info produk, promo, dan update terbaru IraStore99.</p>
+      <a class="btn btn-primary" href="https://whatsapp.com/channel/0029VbDGYwt6BIElpAySFK1s" target="_blank" rel="noopener">Ikuti Channel</a>
+    </div>
+  </div>
+</section>
+
+<section class="pad" id="review">
+  <div class="wrap">
+    <div class="sec-head reveal"><span class="eyebrow">Ulasan</span><h2>Apa kata pembeli?</h2><p>Contoh tampilan ulasan yang nantinya diisi ulasan pembeli asli.</p></div>
+    <div class="grid reveal" id="revGrid"></div>
+    <p class="@IraStore99</p>
+  </div>
+</section>
+
+<section class="pad-sm" id="trust">
+  <div class="wrap">
+    <div class="sec-head reveal"><span class="eyebrow">Kenapa IraStore99</span><h2>Belanja digital tanpa ribet</h2></div>
+    <div class="grid reveal" id="trustGrid"></div>
+  </div>
+</section>
+
+<section class="pad" id="faq">
+  <div class="wrap">
+    <div class="sec-head reveal"><span class="eyebrow">Pertanyaan Umum</span><h2>FAQ</h2><p>Hal-hal yang sering ditanyakan sebelum belanja.</p></div>
+    <div class="faq reveal" id="faqList"></div>
+  </div>
+</section>
+
+<section class="pad-sm">
+  <div class="wrap">
+    <div class="cta reveal">
+      <span class="blob b1"></span><span class="blob b2"></span>
+      <h2>Butuh produk digital?</h2>
+      <p>Cari produk yang kamu butuhkan dan hubungi Admin IraStore99 untuk proses pembelian.</p>
+      <div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap">
+        <a class="btn btn-primary" href="#produk">Mulai Belanja</a>
+        <a class="btn btn-ghost" href="https://wa.me/6287767852091" target="_blank" rel="noopener">Chat Admin</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="fgrid">
+      <div>
+        <a class="logo" href="#beranda"><span class="logo-mark">Ir</span><b>IraStore99</b></a>
+        <p class="muted" style="margin-top:12px;font-size:14px">Solusi kebutuhan digital kamu.</p>
+      </div>
+      <div><h4>Navigasi</h4><ul><li><a href="#beranda">Beranda</a></li><li><a href="#produk">Produk</a></li><li><a href="#harga">Harga</a></li><li><a href="#review">Review</a></li><li><a href="#faq">FAQ</a></li></ul></div>
+      <div><h4>Bantuan</h4><ul><li><a href="#faq">Cara Pembelian</a></li><li><a href="#harga">Pembayaran</a></li><li><a href="https://wa.me/6287767852091" target="_blank" rel="noopener">Chat Admin</a></li><li><a href="#faq">FAQ</a></li></ul></div>
+      <div><h4>Ikuti Kami</h4><ul><li><a href="https://wa.me/6287767852091" target="_blank" rel="noopener">WhatsApp</a></li><li><a href="https://whatsapp.com/channel/0029VbDGYwt6BIElpAySFK1s" target="_blank" rel="noopener">WhatsApp Channel</a></li></ul></div>
+    </div>
+    <p class="fbot">© 2026 IraStore99. All rights reserved.</p>
+  </div>
+</footer>
+
+<a class="fab" href="https://wa.me/6287767852091" target="_blank" rel="noopener" aria-label="Chat Admin via WhatsApp">
+  <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.5 3.5A11 11 0 003.2 17L2 22l5.2-1.2A11 11 0 1020.5 3.5zm-8.4 17a9 9 0 01-4.6-1.3l-.3-.2-3.1.7.7-3-.2-.3A9 9 0 1112.1 20.5zm5-6.7c-.3-.1-1.6-.8-1.9-.9s-.4-.1-.6.2-.7.9-.8 1-.3.2-.6.1a7.4 7.4 0 01-2.2-1.3 8 8 0 01-1.5-1.9c-.2-.3 0-.5.1-.6l.4-.5.3-.5v-.5c0-.2-.6-1.5-.9-2s-.5-.5-.6-.5h-.5a1 1 0 00-.8.4 3.1 3.1 0 00-1 2.3 5.4 5.4 0 001.1 2.8 12.2 12.2 0 004.7 4.1c1.8.7 2.2.6 2.6.5a2.7 2.7 0 001.8-1.2 2.2 2.2 0 00.2-1.2c-.1-.2-.3-.2-.5-.3z"/></svg>
+</a>
+
+<div class="ov" id="ov" role="dialog" aria-modal="true" aria-labelledby="mtitle"><div class="modal" id="modal"></div></div>
+
+<script>
+(function(){
+"use strict";
+const WA="https://wa.me/6287767852091";
+const QRIS="https://files.catbox.moe/l5nzo8.jpg";
+const rp=n=>"Rp"+n.toLocaleString("id-ID");
+const waLink=msg=>WA+"?text="+encodeURIComponent(msg);
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+
+/* ---------- DATA ---------- */
+const robuxAmounts=[[100,18000],[150,25500],[200,34000],[250,42500],[300,51000],[350,59500],[400,68000],[450,76500],[500,85000],[1000,170000],[1500,255000],[2000,340000],[2500,375000],[3000,510000],[4000,680000],[5000,850000]];
+
+const products=[
+  ...robuxAmounts.map(([amt,price],i)=>({
+    id:"robux-"+amt,name:amt.toLocaleString("id-ID")+" Robux",category:"Robux",
+    description:"Top up Robux untuk kebutuhan Roblox kamu.",price,duration:"",
+    badge:amt===500?"Terlaris":"",image:"https://files.catbox.moe/otrh4l.jpg",popular:amt===500?100:60-i,available:true
+  })),
+  {id:"netflix",name:"Netflix",category:"APK Premium",description:"Layanan streaming film dan serial.",price:35000,duration:"1 Bulan",badge:"Populer",image:"https://files.catbox.moe/66bmj1.jpg",popular:98,available:true},
+  {id:"googleone",name:"Google One Pro + YouTube Premium",category:"APK Premium",description:"Penyimpanan Google One Pro plus YouTube Premium.",price:40000,duration:"1 Bulan",badge:"Hemat",image:"https://files.catbox.moe/lm3x7y.jpg",popular:92,available:true},
+  {id:"iqiyi",name:"iQIYI",category:"APK Premium",description:"Streaming drama Asia favorit kamu.",price:30000,duration:"1 Bulan",badge:"",image:"https://files.catbox.moe/8o2xaq.jpg",popular:80,available:true},
+  {id:"disney",name:"Disney+",category:"APK Premium",description:"Film dan serial keluarga dari Disney+.",price:30000,duration:"1 Bulan",badge:"",image:"https://files.catbox.moe/jsnfgj.jpg",popular:85,available:true},
+  {id:"capcut",name:"CapCut",category:"APK Premium",description:"Fitur premium untuk edit video.",price:35000,duration:"1 Bulan",badge:"",image:"https://files.catbox.moe/qdzv6x.jpg",popular:88,available:true},
+  {id:"canva",name:"Canva Admin",category:"APK Premium",description:"Akses desain Canva versi admin.",price:30000,duration:"1 Bulan",badge:"Favorit",image:"https://files.catbox.moe/evbhw1.jpg",popular:95,available:true}
+];
+
+const categories=[
+  {icon:"",name:"Robux",desc:"Game currency dan kebutuhan Roblox.",target:"Robux"},
+  {icon:"",name:"APK Premium",desc:"Nikmati berbagai layanan aplikasi premium.",target:"APK Premium"},
+  {icon:"",name:"Top Up Game",desc:"Berbagai kebutuhan game digital.",target:"all"},
+  {icon:"",name:"Rental Account",desc:"Pilihan akun digital sesuai kebutuhan.",target:"all"},
+  {icon:"",name:"Digital Services",desc:"Berbagai layanan digital lainnya.",target:"all"},
+  {icon:"",name:"Lainnya",desc:"Produk digital lainnya.",target:"all"}
+];
+
+const reviews=[
+  {n:"Rani",r:"Prosesnya cepat, adminnya ramah banget. Robux langsung masuk.",p:"500 Robux"},
+  {n:"Dimas",r:"Harga jelas dari awal, jadi enak mau belanja lagi.",p:"Netflix 1 Bulan"},
+  {n:"Salsa",r:"Baru pertama beli tapi dibantu terus sampai selesai.",p:"Canva 1 Bulan"},
+  {n:"Fajar",r:"Bayar QRIS gampang, tinggal kirim bukti ke admin.",p:"Disney+ 1 Bulan"},
+  {n:"Nadia",r:"Pilihan produknya lengkap dan tampilannya rapi.",p:"CapCut 1 Bulan"},
+  {n:"Bagas",r:"Adminnya fast respon, jadi nggak deg-degan nunggu.",p:"1.000 Robux"}
+];
+
+const trust=[
+  {i:"",t:"Pembayaran Mudah",d:"Gunakan metode pembayaran yang tersedia."},
+  {i:"",t:"Admin Responsif",d:"Hubungi admin melalui WhatsApp."},
+  {i:"",t:"Proses Praktis",d:"Pesan produk dengan alur yang sederhana."},
+  {i:"",t:"Harga Transparan",d:"Lihat harga sebelum melakukan pembelian."}
+];
+
+const faqs=[
+  ["Bagaimana cara membeli produk?","Pilih produk yang kamu butuhkan, klik Beli Sekarang, isi data pemesanan, lalu lanjutkan ke pembayaran dan konfirmasi ke Admin melalui WhatsApp."],
+  ["Bagaimana cara pembayaran?","Pembayaran dilakukan dengan metode yang tersedia di halaman checkout, kemudian bukti pembayaran dikonfirmasi ke Admin melalui WhatsApp."],
+  ["Apakah pembayaran bisa melalui QRIS?","Bisa. Scan QRIS yang muncul pada modal pembayaran, lakukan pembayaran, lalu kirim bukti pembayaran ke Admin melalui WhatsApp."],
+  ["Berapa lama proses pesanan?","Lama proses menyesuaikan ketersediaan produk dan konfirmasi dari Admin. Pada jam aktif Admin biasanya lebih cepat."],
+  ["Bagaimana cara menghubungi admin?","Klik tombol Chat Admin di website ini atau langsung melalui WhatsApp di nomor 0877-6785-2091."],
+  ["Apakah semua produk tersedia setiap saat?","Ketersediaan produk bisa berubah sewaktu-waktu. Sebaiknya tanyakan dulu ke Admin sebelum melakukan pembayaran."],
+  ["Bagaimana jika saya salah membeli produk?","Segera hubungi Admin melalui WhatsApp dengan menyertakan detail pesanan agar bisa dibantu sesuai kondisi pesanan."]
+];
+
+/* ---------- RENDER ---------- */
+const $=s=>document.querySelector(s);
+const cardHTML=p=>`<article class="pcard">
+  ${p.badge?`<span class="badge${p.badge==="Terlaris"?"":" soft"}">${esc(p.badge)}</span>`:""}
+  <div class="thumb" role="img" aria-label="Gambar produk ${esc(p.name)}">${p.image.startsWith("http")?`<img src="${esc(p.image)}" alt="${esc(p.name)}" loading="lazy" />`:p.image}</div>
+  <h3>${esc(p.name)}</h3>
+  ${p.duration?`<span class="dur">${esc(p.duration)}</span>`:""}
+  <p>${esc(p.description)}</p>
+  <div class="price">${rp(p.price)}</div>
+  <div class="acts">
+    <button class="btn btn-primary btn-sm btn-block" data-buy="${p.id}">Beli Sekarang</button>
+    <button class="btn btn-ghost btn-sm btn-block" data-detail="${p.id}">Lihat Detail</button>
+  </div>
+</article>`;
+
+$("#catGrid").innerHTML=categories.map(c=>`<article class="cat"><div class="ico" aria-hidden="true">${c.icon}</div><h3>${c.name}</h3><p>${c.desc}</p><button data-cat="${c.target}">Lihat Produk <span aria-hidden="true"></span></button></article>`).join("");
+$("#revGrid").innerHTML=reviews.map(r=>`<article class="rev"><div class="who"><div class="av" aria-hidden="true">${r.n[0]}</div><div><b>${r.n}</b><div class="stars" aria-label="Rating 5 dari 5"></div></div></div><p>“${r.r}”</p><span class="prod">${r.p}</span></article>`).join("");
+$("#trustGrid").innerHTML=trust.map(t=>`<article class="cat"><div class="ico" aria-hidden="true">${t.i}</div><h3>${t.t}</h3><p>${t.d}</p></article>`).join("");
+$("#robuxGrid").innerHTML=robuxAmounts.map(([a,p])=>`<article class="rcard${a===500?" top":""}">${a===500?'<span class="badge">Terlaris</span>':""}<div class="thumb"><img src="https://files.catbox.moe/otrh4l.jpg" alt="Robux" loading="lazy" /></div><div class="amt">${a.toLocaleString("id-ID")} Robux</div><div class="p">${rp(p)}</div><button class="btn btn-primary btn-sm btn-block" data-buy="robux-${a}">Beli Sekarang</button></article>`).join("");
+$("#apkGrid").innerHTML=products.filter(p=>p.category==="APK Premium").map(cardHTML).join("");
+
+$("#faqList").innerHTML=faqs.map((f,i)=>`<div class="q" data-open="false"><h3 style="margin:0"><button aria-expanded="false" aria-controls="a${i}" data-faq="${i}">${f[0]}<span class="chev" aria-hidden="true"></span></button></h3><div class="ans" id="a${i}"><p>${f[1]}</p></div></div>`).join("");
+
+const cats=[...new Set(products.map(p=>p.category))];
+$("#fcat").insertAdjacentHTML("beforeend",cats.map(c=>`<option value="${c}">${c}</option>`).join(""));
+
+function renderProducts(){
+  const q=$("#q").value.trim().toLowerCase(), cat=$("#fcat").value, sort=$("#fsort").value;
+  let list=products.filter(p=>(cat==="all"||p.category===cat)&&(!q||(p.name+" "+p.category+" "+p.description).toLowerCase().includes(q)));
+  if(sort==="asc")list.sort((a,b)=>a.price-b.price);
+  else if(sort==="desc")list.sort((a,b)=>b.price-a.price);
+  else if(sort==="az")list.sort((a,b)=>a.name.localeCompare(b.name,"id"));
+  else list.sort((a,b)=>b.popular-a.popular);
+  if(!q&&cat==="all"&&sort==="pop")list=list.slice(0,8);
+  $("#prodGrid").innerHTML=list.map(cardHTML).join("");
+  $("#empty").hidden=list.length>0;
+}
+renderProducts();
+$("#q").addEventListener("input",renderProducts);
+$("#fcat").addEventListener("change",renderProducts);
+$("#fsort").addEventListener("change",renderProducts);
+$("#clear").addEventListener("click",()=>{$("#q").value="";$("#fcat").value="all";$("#fsort").value="pop";renderProducts();});
+
+/* ---------- MODAL ---------- */
+const ov=$("#ov"),modal=$("#modal");let lastFocus=null;
+function openModal(html){
+  lastFocus=document.activeElement;
+  modal.innerHTML=html;ov.classList.add("open");document.body.style.overflow="hidden";
+  const f=modal.querySelector("button,a,input");if(f)f.focus();
+}
+function closeModal(){ov.classList.remove("open");modal.innerHTML="";document.body.style.overflow="";if(lastFocus)lastFocus.focus();}
+ov.addEventListener("click",e=>{if(e.target===ov)closeModal();});
+document.addEventListener("keydown",e=>{
+  if(e.key==="Escape"&&ov.classList.contains("open"))closeModal();
+  if(e.key==="Tab"&&ov.classList.contains("open")){
+    const f=[...modal.querySelectorAll('button,a[href],input,select,[tabindex]:not([tabindex="-1"])')].filter(el=>!el.disabled);
+    if(!f.length)return;const first=f[0],last=f[f.length-1];
+    if(e.shiftKey&&document.activeElement===first){e.preventDefault();last.focus();}
+    else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first.focus();}
+  }
+});
+const head=(t,sub)=>`<div class="mhead"><div><h3 id="mtitle">${esc(t)}</h3>${sub?`<p class="muted" style="font-size:13.5px;margin-top:4px">${esc(sub)}</p>`:""}</div><button class="x" data-close aria-label="Tutup"></button></div>`;
+const getP=id=>products.find(p=>p.id===id);
+let qty=1;
+
+function detailModal(id){
+  const p=getP(id);qty=1;
+  const img=p.image.startsWith("http")?`<img src="${esc(p.image)}" alt="${esc(p.name)}" style="width:100%;height:100%;object-fit:cover;border-radius:12px" />`:p.image;
+  openModal(head(p.name,p.category)+`
+    <div class="thumb" style="aspect-ratio:16/8;border-radius:12px;overflow:hidden;background:linear-gradient(150deg,var(--pink-50),#fff);display:grid;place-items:center;border:1px solid var(--pink-100)" role="img" aria-label="Gambar ${esc(p.name)}">${img}</div>
+    <p class="muted" style="margin-top:14px;font-size:14.5px">${esc(p.description)}</p>
+    <div style="margin-top:12px">
+      <div class="row"><span>Paket</span><b>${esc(p.duration||p.name)}</b></div>
+      <div class="row"><span>Harga</span><b>${rp(p.price)}</b></div>
+      <div class="row"><span>Jumlah</span><span class="qty"><button data-q="-1" aria-label="Kurangi"></button><b id="qv">1</b><button data-q="1" aria-label="Tambah">+</button></span></div>
+      <div class="row total"><span>Total</span><b id="tv">${rp(p.price)}</b></div>
+    </div>
+    <div style="display:grid;gap:8px;margin-top:16px">
+      <button class="btn btn-primary btn-block" data-checkout="${p.id}">Beli Sekarang</button>
+      <a class="btn btn-ghost btn-block" target="_blank" rel="noopener" href="${waLink("Halo Admin IraStore99, saya ingin bertanya tentang "+p.name+".")}">Chat Admin</a>
+    </div>`);
+}
+function checkoutModal(id){
+  const p=getP(id);
+  openModal(head("Checkout","Isi data pemesanan kamu")+`
+    <div class="row"><span>Produk</span><b>${esc(p.name)}</b></div>
+    <div class="row"><span>Paket</span><b>${esc(p.duration||p.name)}</b></div>
+    <div class="row"><span>Harga</span><b>${rp(p.price)}</b></div>
+    <div class="row"><span>Jumlah</span><span class="qty"><button data-q="-1" aria-label="Kurangi"></button><b id="qv">${qty}</b><button data-q="1" aria-label="Tambah">+</button></span></div>
+    <div class="row total"><span>Total</span><b id="tv">${rp(p.price*qty)}</b></div>
+    <label class="lbl" for="nm">Nama pembeli</label><input class="inp" id="nm" placeholder="Nama kamu" />
+    <label class="lbl" for="wa">Kontak WhatsApp</label><input class="inp" id="wa" inputmode="numeric" placeholder="08xxxxxxxxxx" />
+    <label class="lbl">Metode pembayaran</label>
+    <div class="row" style="border:1px solid var(--border);border-radius:16px;padding:12px;background:var(--bg-soft)"><span>QRIS</span><b>Dipilih</b></div>
+    <p class="hint">Konfirmasi pembayaran dilakukan secara manual oleh Admin melalui WhatsApp. Belum ada verifikasi pembayaran otomatis pada website ini.</p>
+    <button class="btn btn-primary btn-block" style="margin-top:14px" data-pay="${p.id}">Lanjut ke Pembayaran</button>`);
+}
+function payModal(id,nama,kontak){
+  const p=getP(id),total=p.price*qty;
+  const msg=`Halo Admin IraStore99, saya ingin membeli ${p.name} dengan paket ${p.duration||p.name}.\nJumlah: ${qty}\nTotal: ${rp(total)}\nNama: ${nama||"-"}\nWhatsApp: ${kontak||"-"}\nSaya sudah melakukan pembayaran QRIS dan akan mengirim bukti pembayaran.`;
+  openModal(head("Pembayaran QRIS","Scan QRIS untuk melakukan pembayaran.")+`
+    <img class="qris" src="${QRIS}" alt="Kode QRIS pembayaran IraStore99" loading="lazy" />
+    <div class="row total"><span>Total</span><b>${rp(total)}</b></div>
+    <p class="hint">Setelah pembayaran, kirim bukti pembayaran ke Admin melalui WhatsApp.</p>
+    <div style="display:grid;gap:8px;margin-top:14px">
+      <a class="btn btn-primary btn-block" target="_blank" rel="noopener" href="${waLink(msg)}">Konfirmasi Pembayaran</a>
+      <a class="btn btn-ghost btn-block" target="_blank" rel="noopener" href="${waLink("Halo Admin IraStore99, saya butuh bantuan terkait pesanan "+p.name+".")}">Bantuan</a>
+    </div>`);
+}
+
+document.addEventListener("click",e=>{
+  const t=e.target.closest("[data-buy],[data-detail],[data-close],[data-checkout],[data-pay],[data-q],[data-cat],[data-faq]");
+  if(!t)return;
+  if(t.dataset.buy!==undefined&&t.dataset.buy){qty=1;checkoutModal(t.dataset.buy);}
+  else if(t.dataset.detail){detailModal(t.dataset.detail);}
+  else if(t.hasAttribute("data-close")){closeModal();}
+  else if(t.dataset.checkout){checkoutModal(t.dataset.checkout);}
+  else if(t.dataset.pay){payModal(t.dataset.pay,modal.querySelector("#nm")?.value,modal.querySelector("#wa")?.value);}
+  else if(t.dataset.q){
+    const id=modal.querySelector("[data-checkout],[data-pay]")?.dataset.checkout||modal.querySelector("[data-pay]")?.dataset.pay;
+    qty=Math.max(1,Math.min(99,qty+Number(t.dataset.q)));
+    const p=getP(id);modal.querySelector("#qv").textContent=qty;
+    if(p)modal.querySelector("#tv").textContent=rp(p.price*qty);
+  }
+  else if(t.dataset.cat){
+    $("#fcat").value=cats.includes(t.dataset.cat)?t.dataset.cat:"all";$("#q").value="";renderProducts();
+    document.getElementById("produk").scrollIntoView({behavior:"smooth"});
+  }
+  else if(t.dataset.faq!==undefined){
+    const box=t.closest(".q"),ans=box.querySelector(".ans"),open=box.dataset.open==="true";
+    box.dataset.open=String(!open);t.setAttribute("aria-expanded",String(!open));
+    ans.style.maxHeight=open?"0px":ans.scrollHeight+"px";
+  }
+});
+
+/* ---------- NAV / MENU ---------- */
+const nav=$("#nav"),burger=$("#burger"),mmenu=$("#mmenu");
+const onScroll=()=>nav.classList.toggle("scrolled",window.scrollY>10);
+onScroll();window.addEventListener("scroll",onScroll,{passive:true});
+burger.addEventListener("click",()=>{
+  const open=mmenu.classList.toggle("open");
+  burger.setAttribute("aria-expanded",String(open));
+});
+mmenu.addEventListener("click",e=>{if(e.target.closest("a")){mmenu.classList.remove("open");burger.setAttribute("aria-expanded","false");}});
+
+/* ---------- REVEAL + COUNTERS ---------- */
+const io=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){en.target.classList.add("in");io.unobserve(en.target);}}),{threshold:.12});
+document.querySelectorAll(".reveal").forEach(el=>io.observe(el));
+const sio=new IntersectionObserver(es=>es.forEach(en=>{
+  if(!en.isIntersecting)return;sio.unobserve(en.target);
+  en.target.querySelectorAll("b").forEach(b=>{
+    if(b.dataset.text){b.textContent=b.dataset.text;return;}
+    const target=Number(b.dataset.count),start=performance.now(),dur=1200;
+    const step=now=>{const k=Math.min(1,(now-start)/dur);b.textContent=Math.round(target*(1-Math.pow(1-k,3))).toLocaleString("id-ID")+(b.dataset.suffix||"");if(k<1)requestAnimationFrame(step);};
+    requestAnimationFrame(step);
+  });
+}),{threshold:.35});
+sio.observe($("#stats"));
+})();
+</script>
+</body>
+</html>
